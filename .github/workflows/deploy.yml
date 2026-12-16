@@ -6,6 +6,9 @@ jobs:
   deploy:
     name: Deploy my app
     runs-on: self-hosted
+    permissions:
+      contents: read
+      deployments: write
 
     steps:
       - uses: actions/checkout@v6
